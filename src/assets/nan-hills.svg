@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3557"/>
+      <stop offset=".55" stop-color="#4a6a8c"/>
+      <stop offset="1" stop-color="#e6b98f"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="520" fill="url(#sky)"/>
+  <circle cx="1080" cy="318" r="44" fill="#f7dcb4"/>
+  <path d="M0 370 150 318 270 350 430 290 590 352 740 312 900 360 1050 322 1210 296 1330 340 1440 306V520H0Z" fill="#8ba0b3"/>
+  <rect y="330" width="1440" height="100" fill="url(#mist)"/>
+  <path d="M0 420 120 384 290 418 460 356 640 420 800 380 980 426 1150 372 1300 412 1440 380V520H0Z" fill="#4d6b86"/>
+  <rect y="400" width="1440" height="80" fill="url(#mist)"/>
+  <path d="M0 462 180 436 360 470 560 430 760 474 960 440 1160 476 1320 442 1440 462V520H0Z" fill="#1d3557"/>
+</svg>

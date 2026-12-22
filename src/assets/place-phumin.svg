@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#f1d9b3"/>
+  <path d="M0 150 60 120 120 145 200 112 260 140 320 118V200H0Z" fill="#dcb98a"/>
+  <!-- ยอดกลาง -->
+  <path d="M160 14 166 52H154Z" fill="#c8912f"/>
+  <path d="M146 66 151 50H169L174 66Z" fill="#c8912f"/>
+  <!-- หลังคาซ้อนชั้น -->
+  <path d="M160 58 196 92H124Z" fill="#9c3a2c"/>
+  <path d="M160 74 222 116H98Z" fill="#b4483a"/>
+  <path d="M98 116 160 74 222 116" fill="none" stroke="#c8912f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M104 112 60 134H260L216 112Z" fill="#9c3a2c"/>
+  <!-- ตัววิหาร -->
+  <rect x="76" y="134" width="168" height="36" fill="#fffaf0"/>
+  <path d="M146 170V146L160 132 174 146V170Z" fill="#c8912f"/>
+  <path d="M152 170V149L160 141 168 149V170Z" fill="#6d2a20"/>
+  <path d="M94 144h14v18H94zM118 144h14v18h-14zM188 144h14v18h-14zM212 144h14v18h-14z" fill="#6d2a20"/>
+  <path d="M66 170H254V178H66ZM52 178H268V188H52Z" fill="#eadfca"/>
+  <rect y="188" width="320" height="12" fill="#7d8b5a"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#d5e0dc"/>
+  <path d="M0 116 70 70 130 104 210 56 270 96 320 74V200H0Z" fill="#8fa88f"/>
+  <path d="M0 146 80 112 170 140 250 108 320 134V200H0Z" fill="#5f7d66"/>
+  <rect y="164" width="320" height="36" fill="#8a6545"/>
+  <!-- กองเกลือในตะกร้า -->
+  <path d="M100 126C122 108 140 66 160 62S200 108 220 126Z" fill="#fff"/>
+  <path d="M160 62C180 66 198 108 220 126H176C182 104 174 80 160 62Z" fill="#e3e9ec"/>
+  <path d="M92 124H228L208 182H112Z" fill="#c8912f"/>
+  <path d="M97 138H223M102 152H218M107 166H213" stroke="#8d6119" stroke-width="3"/>
+  <path d="M120 126 128 182M146 126 149 182M174 126 171 182M200 126 192 182" stroke="#8d6119" stroke-width="3"/>
+  <rect x="86" y="119" width="148" height="9" rx="4.5" fill="#a87520"/>
+  <path d="M34 182C40 170 50 164 56 164S74 170 80 182ZM246 182C252 172 260 167 266 167S282 172 288 182Z" fill="#fff"/>
+</svg>
