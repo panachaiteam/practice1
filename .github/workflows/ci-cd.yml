@@ -33,3 +33,16 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/deploy-pages@v4
+  docker:
+needs: ci
+if: github.event_name == 'push'
+runs-on: ubuntu-latest
+env:
+IMAGE: ${{ secrets.DOCKER_USER}}/cicd_practice1
+steps:
+uses: actions/checkout@v6
+run: |
+ echo "${{ secrets. DOCKER_TOKEN }}" |
+ docker login -u "${{ secrets.DOCKER_USER}}" --password-stdin
+run: docker build t $IMAGE:${{ github.sha }} t $IMAGE:latest
+run: docker push-all-tags $IMAGE
